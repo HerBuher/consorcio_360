@@ -1,0 +1,1 @@
+print('AutoScan360 backend iniciado')
